@@ -1,0 +1,14 @@
+{
+  "version": "2026.12.05-workbench",
+  "builtUtc": "2026-12-05T04:12:20.660Z",
+  "sourceHead": "53254979596fc4ce2819178ec62804d36babc15b",
+  "sourceSnapshotSha256": "5c92fc1b147d425cba3f0d3ecea49ce423b4effdba6913c61d37588498c60cf1",
+  "features": [
+    "map-workbench",
+    "combined-filters",
+    "place-preview",
+    "record-date-time",
+    "fullscreen-place-form",
+    "album-photo-selection-layout-drafts"
+  ]
+}
